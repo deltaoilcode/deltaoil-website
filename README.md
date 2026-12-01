@@ -1,8 +1,8 @@
 # Delta Oil website
 
-One-page static site for [deltaoileg.com](https://deltaoileg.com/), designed for GitHub Pages. It uses the source site's green brand direction and summarizes its used cooking oil collection, quality control, and biodiesel feedstock activities.
+One-page static site for [deltaoileg.com](https://deltaoileg.com/), designed for GitHub Pages. It follows the original green brand direction and includes the old site's mission, reported impact figures, company history, three collection services, quality information, Go Green topics, eight featured supplier logos, and contact details. Historical figures and claims are identified as such where their current status cannot be verified.
 
-The contact address is `info@deltaoileg.com`. There is no contact form or backend.
+The contact address is `info@deltaoileg.com`. There is no contact form or backend. The phone number and physical address are taken from the former website; confirm them before treating them as current business details.
 
 ## Preview locally
 
