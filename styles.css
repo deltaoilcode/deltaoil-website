@@ -22,3 +22,5 @@
 @media(max-width:760px){.brand-logo{height:46px}.brand-footer .brand-logo{height:46px}}
 .quality-art{height:auto;aspect-ratio:3/2;background:none}.quality-photo{display:block;width:100%;height:100%;object-fit:cover}.quality-marks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:27px}.quality-marks figure{margin:0;min-height:145px;padding:15px;background:#f9fbf6;border:1px solid var(--line);border-radius:13px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px}.quality-marks img{display:block;max-width:100%;height:78px;object-fit:contain}.quality-marks figcaption{font-size:.68rem;line-height:1.35;color:#597469;font-weight:700}.quality-copy .quality-mark-note{font-size:.69rem;line-height:1.5;color:#758779;margin:10px 0 0}
 @media(max-width:760px){.quality-art{height:auto}.quality-marks figure{min-height:133px;padding:10px}.quality-marks img{height:66px}}
+.quality-marks figure{min-height:158px}.quality-marks img{height:90px}.quality-marks figcaption{max-width:180px}
+@media(max-width:760px){.quality-marks figure{min-height:122px}.quality-marks img{height:66px}}
